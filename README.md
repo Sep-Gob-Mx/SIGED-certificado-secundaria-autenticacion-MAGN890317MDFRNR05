@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-MAGN890317MDFRNR05
+MAGN890317MDFRNR05
